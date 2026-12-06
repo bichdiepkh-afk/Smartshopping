@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="Blue running sneaker">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4f8ff"/><stop offset="1" stop-color="#dce8fb"/></linearGradient>
+    <linearGradient id="upper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2f6be0"/><stop offset=".55" stop-color="#1d4ed8"/><stop offset="1" stop-color="#122a55"/></linearGradient>
+    <linearGradient id="sole" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#d7e0ec"/></linearGradient>
+    <filter id="sh" x="-20%" y="-30%" width="140%" height="170%"><feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#0b1b3f" flood-opacity=".2"/></filter>
+  </defs>
+  <rect width="480" height="360" fill="url(#bg)"/>
+  <circle cx="406" cy="60" r="100" fill="#fff" opacity=".45"/>
+  <circle cx="64" cy="312" r="76" fill="#bfd3f4" opacity=".3"/>
+  <ellipse cx="246" cy="300" rx="168" ry="16" fill="#0b1b3f" opacity=".11"/>
+  <g filter="url(#sh)">
+    <path d="M78 258c2 20 17 34 38 34h252c27 0 45-10 55-28 3-6-1-12-8-13l-28-5-5-8H92c-10 0-15 8-14 20Z" fill="url(#sole)"/>
+    <path d="M80 274c5 11 18 18 36 18h252c22 0 38-7 48-20l-24-4c-30 10-92 10-156 8-54-2-104-1-156-2Z" fill="#b9c7da"/>
+    <path d="M92 258c-9-30 4-58 27-78l42-34c10-8 24-7 33 3l27 29 40 11c34 9 64 23 88 45l12 11-52 6-217 7Z" fill="url(#upper)"/>
+    <path d="M96 246c-2-22 9-44 27-59l41-33c6-5 15-4 20 2l26 29-24 14-38 34-52 13Z" fill="#5b93f5" opacity=".45"/>
+    <path d="M160 210c28 2 57 7 82 17 22 9 40 20 54 34l-18 2c-24-16-50-28-80-35-15-4-27-7-38-18Z" fill="#38bdf8" opacity=".85"/>
+    <path d="M107 240c32-10 63-27 86-50" fill="none" stroke="#f59e0b" stroke-width="7" stroke-linecap="round"/>
+    <path d="M142 186l30 14M158 170l31 15M175 155l31 15M193 141l28 15" stroke="#f8fafc" stroke-width="6" stroke-linecap="round"/>
+    <path d="M122 156c8-4 16-2 21 5" stroke="#f8fafc" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+    <path d="M352 198c-12 14-30 23-52 27" stroke="#93c5fd" stroke-width="4" stroke-linecap="round" opacity=".6"/>
+    <circle cx="132" cy="281" r="4" fill="#94a3b8"/>
+    <circle cx="350" cy="281" r="4" fill="#94a3b8"/>
+  </g>
+</svg>

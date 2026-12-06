@@ -1,0 +1,245 @@
+/* ==========================================================================
+   Smart Shopping — Design tokens
+   ========================================================================== */
+
+@font-face {
+  font-family: "Inter";
+  src: url("../fonts/inter-latin.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6,
+    U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122,
+    U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("../fonts/inter-vietnamese.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169,
+    U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323,
+    U+0329, U+1EA0-1EF9, U+20AB;
+}
+
+:root {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI",
+    Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: "SFMono-Regular", ui-monospace, "Cascadia Mono", "Segoe UI Mono",
+    Menlo, Consolas, monospace;
+
+  --radius-xs: 6px;
+  --radius-sm: 9px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-2xl: 26px;
+  --radius-pill: 999px;
+
+  --sidebar-width: 258px;
+  --topbar-height: 72px;
+  --content-max: 1460px;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --speed-fast: 140ms;
+  --speed: 220ms;
+  --speed-slow: 420ms;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 28px;
+  --space-8: 32px;
+  --space-10: 40px;
+
+  --cat-groceries: #0f9d76;
+  --cat-groceries-soft: #e6f7f1;
+  --cat-household: #3457f5;
+  --cat-household-soft: #edf1ff;
+  --cat-personal: #e8558f;
+  --cat-personal-soft: #fdeef5;
+  --cat-health: #e5484d;
+  --cat-health-soft: #fdeeee;
+  --cat-electronics: #6d5ce7;
+  --cat-electronics-soft: #f1eeff;
+  --cat-fashion: #d98a0b;
+  --cat-fashion-soft: #fff6e5;
+  --cat-entertainment: #9333ea;
+  --cat-entertainment-soft: #f7edfe;
+  --cat-kids: #ea7a27;
+  --cat-kids-soft: #fff1e7;
+  --cat-pets: #0d9488;
+  --cat-pets-soft: #e6f7f5;
+  --cat-other: #64748b;
+  --cat-other-soft: #f1f5f9;
+
+  color-scheme: light;
+}
+
+:root,
+:root[data-theme="light"] {
+  --bg-app: #f4f6fb;
+  --bg-elevated: #ffffff;
+  --bg-card: #ffffff;
+  --bg-subtle: #f8f9fd;
+  --bg-muted: #eef1f8;
+  --bg-hover: #f4f6fc;
+  --bg-active: #edf1fe;
+  --bg-inset: #f6f8fc;
+
+  --text: #101828;
+  --text-secondary: #566079;
+  --text-muted: #8790a5;
+  --text-faint: #a8b0c2;
+  --text-inverse: #ffffff;
+
+  --border: #e7eaf2;
+  --border-strong: #d7dce9;
+  --border-focus: #3457f5;
+
+  --primary: #3457f5;
+  --primary-strong: #2745d6;
+  --primary-soft: #edf1ff;
+  --primary-softer: #f5f7ff;
+  --primary-contrast: #ffffff;
+
+  --accent: #0f9d76;
+  --accent-strong: #0a7d5e;
+  --accent-soft: #e6f7f1;
+
+  --success: #0f9d76;
+  --success-soft: #e6f7f1;
+  --warning: #d98a0b;
+  --warning-strong: #a86a05;
+  --warning-soft: #fff6e5;
+  --danger: #e5484d;
+  --danger-strong: #c53338;
+  --danger-soft: #fdeeee;
+  --info: #3457f5;
+  --info-soft: #edf1ff;
+
+  --shadow-xs: 0 1px 2px rgba(16, 24, 40, 0.05);
+  --shadow-sm: 0 1px 3px rgba(16, 24, 40, 0.06),
+    0 1px 2px rgba(16, 24, 40, 0.04);
+  --shadow-card: 0 1px 2px rgba(16, 24, 40, 0.04),
+    0 10px 26px -18px rgba(16, 24, 40, 0.18);
+  --shadow-lift: 0 2px 4px rgba(16, 24, 40, 0.04),
+    0 18px 36px -18px rgba(16, 24, 40, 0.24);
+  --shadow-pop: 0 20px 55px -18px rgba(12, 22, 51, 0.3),
+    0 4px 14px rgba(12, 22, 51, 0.08);
+
+  --sidebar-bg: #0b1733;
+  --sidebar-bg-2: #0e1d40;
+  --sidebar-text: #aab5cf;
+  --sidebar-text-strong: #ffffff;
+  --sidebar-border: rgba(255, 255, 255, 0.08);
+  --sidebar-hover: rgba(255, 255, 255, 0.07);
+  --sidebar-active: rgba(96, 124, 255, 0.18);
+
+  --topbar-bg: rgba(255, 255, 255, 0.82);
+  --chart-grid: #edf0f7;
+  --chart-axis: #98a1b4;
+  --chart-budget: #c9d2e8;
+  --chart-track: #eef1f8;
+  --ring-track: #edf0f7;
+
+  --hero-bg: linear-gradient(145deg, #0b1733 0%, #142a5e 58%, #1f3a83 100%);
+  --hero-text: #ffffff;
+  --hero-muted: #b8c5e4;
+  --hero-border: rgba(255, 255, 255, 0.13);
+  --hero-soft: rgba(255, 255, 255, 0.09);
+
+  --overlay: rgba(10, 18, 38, 0.52);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg-app: #080d19;
+  --bg-elevated: #0f1628;
+  --bg-card: #101a2e;
+  --bg-subtle: #0c1425;
+  --bg-muted: #1a2439;
+  --bg-hover: #162137;
+  --bg-active: #1a2947;
+  --bg-inset: #0b1222;
+
+  --text: #eef2fb;
+  --text-secondary: #a3aec5;
+  --text-muted: #7d89a2;
+  --text-faint: #626e87;
+  --text-inverse: #0b1222;
+
+  --border: #1f2a41;
+  --border-strong: #2b3855;
+  --border-focus: #7d97ff;
+
+  --primary: #708cff;
+  --primary-strong: #8aa0ff;
+  --primary-soft: rgba(88, 118, 255, 0.16);
+  --primary-softer: rgba(88, 118, 255, 0.08);
+  --primary-contrast: #0a1020;
+
+  --accent: #33c79a;
+  --accent-strong: #5cd9b2;
+  --accent-soft: rgba(51, 199, 154, 0.13);
+
+  --success: #33c79a;
+  --success-soft: rgba(51, 199, 154, 0.13);
+  --warning: #f1b44c;
+  --warning-strong: #f8c86f;
+  --warning-soft: rgba(241, 180, 76, 0.13);
+  --danger: #ff7378;
+  --danger-strong: #ff9296;
+  --danger-soft: rgba(255, 115, 120, 0.13);
+  --info: #708cff;
+  --info-soft: rgba(88, 118, 255, 0.13);
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.35);
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.25),
+    0 14px 30px -20px rgba(0, 0, 0, 0.7);
+  --shadow-lift: 0 2px 6px rgba(0, 0, 0, 0.3),
+    0 22px 44px -20px rgba(0, 0, 0, 0.75);
+  --shadow-pop: 0 26px 70px -18px rgba(0, 0, 0, 0.8),
+    0 6px 20px rgba(0, 0, 0, 0.4);
+
+  --sidebar-bg: #060b15;
+  --sidebar-bg-2: #0a1324;
+  --sidebar-text: #93a0ba;
+  --sidebar-text-strong: #f4f7ff;
+  --sidebar-border: rgba(255, 255, 255, 0.07);
+  --sidebar-hover: rgba(255, 255, 255, 0.06);
+  --sidebar-active: rgba(112, 140, 255, 0.17);
+
+  --topbar-bg: rgba(10, 16, 30, 0.8);
+  --chart-grid: #1b263d;
+  --chart-axis: #6e7a93;
+  --chart-budget: #3a4763;
+  --chart-track: #1a2539;
+  --ring-track: #1d2940;
+
+  --hero-bg: linear-gradient(145deg, #0a1328 0%, #13234a 58%, #1b326d 100%);
+  --hero-text: #ffffff;
+  --hero-muted: #a9b8da;
+  --hero-border: rgba(255, 255, 255, 0.11);
+  --hero-soft: rgba(255, 255, 255, 0.07);
+
+  --overlay: rgba(2, 6, 14, 0.72);
+
+  --cat-groceries-soft: rgba(15, 157, 118, 0.14);
+  --cat-household-soft: rgba(52, 87, 245, 0.16);
+  --cat-personal-soft: rgba(232, 85, 143, 0.14);
+  --cat-health-soft: rgba(229, 72, 77, 0.14);
+  --cat-electronics-soft: rgba(109, 92, 231, 0.16);
+  --cat-fashion-soft: rgba(217, 138, 11, 0.14);
+  --cat-entertainment-soft: rgba(147, 51, 234, 0.15);
+  --cat-kids-soft: rgba(234, 122, 39, 0.14);
+  --cat-pets-soft: rgba(13, 148, 136, 0.14);
+  --cat-other-soft: rgba(100, 116, 139, 0.16);
+}

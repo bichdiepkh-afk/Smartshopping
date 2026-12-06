@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="Navy everyday backpack">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4f8ff"/><stop offset="1" stop-color="#dce8fb"/></linearGradient>
+    <linearGradient id="bag" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1b3a70"/><stop offset="1" stop-color="#0a1834"/></linearGradient>
+    <linearGradient id="pocket" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#3b82f6"/><stop offset="1" stop-color="#1d4ed8"/></linearGradient>
+    <filter id="sh" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="16" stdDeviation="15" flood-color="#0b1b3f" flood-opacity=".2"/></filter>
+  </defs>
+  <rect width="480" height="360" fill="url(#bg)"/>
+  <circle cx="404" cy="62" r="102" fill="#fff" opacity=".45"/>
+  <circle cx="70" cy="312" r="76" fill="#bfd3f4" opacity=".3"/>
+  <ellipse cx="240" cy="308" rx="112" ry="15" fill="#0b1b3f" opacity=".11"/>
+  <g filter="url(#sh)">
+    <path d="M196 94c-20 14-32 40-32 70" fill="none" stroke="#173463" stroke-width="13" stroke-linecap="round"/>
+    <path d="M284 94c20 14 32 40 32 70" fill="none" stroke="#173463" stroke-width="13" stroke-linecap="round"/>
+    <path d="M216 92c0-14 10-24 24-24s24 10 24 24" fill="none" stroke="#2f6be0" stroke-width="9" stroke-linecap="round"/>
+    <rect x="150" y="96" width="180" height="196" rx="52" fill="url(#bag)"/>
+    <path d="M170 142c0-22 14-38 34-38h72c20 0 34 16 34 38v14H170Z" fill="#173463"/>
+    <rect x="176" y="182" width="128" height="88" rx="30" fill="url(#pocket)"/>
+    <rect x="190" y="196" width="100" height="5" rx="2.5" fill="#93c5fd" opacity=".7"/>
+    <path d="M190 220h100" stroke="#173463" stroke-width="3" stroke-linecap="round" opacity=".45"/>
+    <rect x="242" y="214" width="18" height="10" rx="4" fill="#f59e0b"/>
+    <path d="M190 240h100" stroke="#173463" stroke-width="3" stroke-linecap="round" opacity=".3"/>
+    <path d="M178 152h124" stroke="#7aa7f2" stroke-width="3" stroke-linecap="round" opacity=".5"/>
+    <rect x="226" y="158" width="28" height="15" rx="6" fill="#0a1834"/>
+    <rect x="232" y="162" width="16" height="4" rx="2" fill="#f59e0b"/>
+    <rect x="154" y="208" width="12" height="48" rx="6" fill="#173463"/>
+    <rect x="314" y="208" width="12" height="48" rx="6" fill="#173463"/>
+    <path d="M196 96c0-8 6-14 14-14h60c8 0 14 6 14 14" fill="none" stroke="#0a1834" stroke-width="8" stroke-linecap="round"/>
+  </g>
+</svg>

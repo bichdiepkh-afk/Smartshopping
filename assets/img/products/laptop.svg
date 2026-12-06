@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="Thin laptop with blue display">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4f8ff"/><stop offset="1" stop-color="#dce8fb"/></linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1d4ed8"/><stop offset="1" stop-color="#0a1834"/></linearGradient>
+    <linearGradient id="base" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f8fafc"/><stop offset="1" stop-color="#cfd9e8"/></linearGradient>
+    <filter id="sh" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#0b1b3f" flood-opacity=".2"/></filter>
+  </defs>
+  <rect width="480" height="360" fill="url(#bg)"/>
+  <circle cx="410" cy="56" r="100" fill="#fff" opacity=".5"/>
+  <circle cx="64" cy="312" r="80" fill="#bfd3f4" opacity=".3"/>
+  <ellipse cx="240" cy="302" rx="168" ry="16" fill="#0b1b3f" opacity=".11"/>
+  <g filter="url(#sh)">
+    <rect x="120" y="70" width="240" height="160" rx="13" fill="#132a52"/>
+    <rect x="129" y="79" width="222" height="142" rx="7" fill="url(#screen)"/>
+    <rect x="144" y="94" width="82" height="12" rx="6" fill="#fff" opacity=".92"/>
+    <rect x="144" y="113" width="52" height="7" rx="3.5" fill="#8ab4ff" opacity=".7"/>
+    <rect x="144" y="137" width="66" height="52" rx="7" fill="#fff" opacity=".1"/>
+    <rect x="218" y="137" width="66" height="52" rx="7" fill="#fff" opacity=".1"/>
+    <rect x="292" y="137" width="44" height="52" rx="7" fill="#fff" opacity=".1"/>
+    <path d="M152 180v-16M170 180v-27M188 180v-21" stroke="#5eead4" stroke-width="5" stroke-linecap="round"/>
+    <path d="M226 180v-22M244 180v-12M262 180v-31" stroke="#93c5fd" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="314" cy="158" r="14" fill="none" stroke="#5eead4" stroke-width="5" stroke-dasharray="66 22" transform="rotate(-90 314 158)"/>
+    <rect x="292" y="204" width="34" height="5" rx="2.5" fill="#8ab4ff" opacity=".5"/>
+    <path d="M96 232h288l22 25a6 6 0 0 1-4.6 9.8H78.6a6 6 0 0 1-4.6-9.8Z" fill="url(#base)"/>
+    <path d="M96 232h288l5 6H91Z" fill="#aebdd2"/>
+    <rect x="206" y="239" width="68" height="7" rx="3.5" fill="#aebdd2"/>
+    <circle cx="240" cy="276" r="3" fill="#94a3b8"/>
+  </g>
+</svg>

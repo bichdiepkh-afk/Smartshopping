@@ -1,0 +1,10 @@
+{
+  "name": "smart-shopping",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Smart Shopping — a fully interactive shopping companion UI with a shared design system.",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  }
+}

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="Smart LED desk lamp">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4f8ff"/><stop offset="1" stop-color="#dbe7fb"/></linearGradient>
+    <linearGradient id="arm" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#1e3a8a"/><stop offset="1" stop-color="#2f6be0"/></linearGradient>
+    <linearGradient id="shade" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#3b82f6"/><stop offset="1" stop-color="#1d4ed8"/></linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fde68a" stop-opacity=".55"/><stop offset="1" stop-color="#fde68a" stop-opacity="0"/></linearGradient>
+    <filter id="sh" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#0b1b3f" flood-opacity=".18"/></filter>
+  </defs>
+  <rect width="480" height="360" fill="url(#bg)"/>
+  <circle cx="406" cy="62" r="102" fill="#fff" opacity=".45"/>
+  <circle cx="66" cy="312" r="76" fill="#bfd3f4" opacity=".3"/>
+  <ellipse cx="248" cy="302" rx="120" ry="15" fill="#0b1b3f" opacity=".1"/>
+  <g filter="url(#sh)">
+    <path d="M300 128h54l25 58H275Z" fill="url(#shade)"/>
+    <path d="M287 180h105" stroke="#dbe9ff" stroke-width="7" stroke-linecap="round"/>
+    <path d="M288 185h104l34 108H252Z" fill="url(#glow)"/>
+    <path d="M240 286v-74c0-36 22-62 56-62h18" fill="none" stroke="url(#arm)" stroke-width="13" stroke-linecap="round"/>
+    <circle cx="294" cy="150" r="13" fill="#173463"/>
+    <circle cx="294" cy="150" r="5" fill="#7aa7f2"/>
+    <path d="M240 212c-8-8-20-8-28 0" fill="none" stroke="#173463" stroke-width="9" stroke-linecap="round"/>
+    <ellipse cx="240" cy="286" rx="76" ry="18" fill="#173463"/>
+    <ellipse cx="240" cy="282" rx="76" ry="18" fill="#2f6be0"/>
+    <ellipse cx="240" cy="280" rx="52" ry="10" fill="#5b93f5" opacity=".35"/>
+    <circle cx="278" cy="280" r="5" fill="#7dd3fc"/>
+    <path d="M326 138l6 14 14 6-14 6-6 14-6-14-14-6 14-6 6-14Z" fill="#fde68a" opacity=".9"/>
+  </g>
+</svg>

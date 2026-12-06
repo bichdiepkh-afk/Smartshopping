@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="Aviator sunglasses">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4f8ff"/><stop offset="1" stop-color="#dbe7fb"/></linearGradient>
+    <linearGradient id="lens" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1e3a8a"/><stop offset=".5" stop-color="#2563eb"/><stop offset="1" stop-color="#0a1834"/></linearGradient>
+    <linearGradient id="frame" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#eab308"/><stop offset=".5" stop-color="#fde68a"/><stop offset="1" stop-color="#ca8a04"/></linearGradient>
+    <filter id="sh" x="-30%" y="-40%" width="160%" height="190%"><feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#0b1b3f" flood-opacity=".22"/></filter>
+  </defs>
+  <rect width="480" height="360" fill="url(#bg)"/>
+  <circle cx="404" cy="62" r="102" fill="#fff" opacity=".45"/>
+  <circle cx="68" cy="312" r="76" fill="#bfd3f4" opacity=".3"/>
+  <ellipse cx="240" cy="272" rx="142" ry="13" fill="#0b1b3f" opacity=".1"/>
+  <g filter="url(#sh)">
+    <path d="M82 156c20-10 44-16 68-16" stroke="url(#frame)" stroke-width="7" stroke-linecap="round"/>
+    <path d="M398 156c-20-10-44-16-68-16" stroke="url(#frame)" stroke-width="7" stroke-linecap="round"/>
+    <path d="M122 134h70c14 0 24 12 22 26l-7 42c-3 18-17 30-35 30h-16c-20 0-35-15-36-35l-1-34c-1-16 1-29 3-29Z" fill="url(#lens)" stroke="url(#frame)" stroke-width="6"/>
+    <path d="M358 134h-70c-14 0-24 12-22 26l7 42c3 18 17 30 35 30h16c20 0 35-15 36-35l1-34c1-16-1-29-3-29Z" fill="url(#lens)" stroke="url(#frame)" stroke-width="6"/>
+    <path d="M212 146c10-8 46-8 56 0" fill="none" stroke="url(#frame)" stroke-width="7" stroke-linecap="round"/>
+    <path d="M136 152c12-8 28-11 44-10" stroke="#93c5fd" stroke-width="5" stroke-linecap="round" opacity=".45"/>
+    <path d="M300 152c12-8 28-11 44-10" stroke="#93c5fd" stroke-width="5" stroke-linecap="round" opacity=".45"/>
+    <path d="M146 176c8 20 20 34 38 42" stroke="#7dd3fc" stroke-width="4" stroke-linecap="round" opacity=".25"/>
+    <path d="M334 176c-8 20-20 34-38 42" stroke="#7dd3fc" stroke-width="4" stroke-linecap="round" opacity=".25"/>
+  </g>
+</svg>

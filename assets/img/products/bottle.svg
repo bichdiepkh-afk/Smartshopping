@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="Insulated stainless steel water bottle">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4f8ff"/><stop offset="1" stop-color="#dbe7fb"/></linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#1d4ed8"/><stop offset=".38" stop-color="#3b82f6"/><stop offset=".72" stop-color="#2563eb"/><stop offset="1" stop-color="#173463"/></linearGradient>
+    <linearGradient id="cap" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1b3a70"/><stop offset="1" stop-color="#0a1834"/></linearGradient>
+    <filter id="sh" x="-40%" y="-30%" width="180%" height="170%"><feDropShadow dx="0" dy="16" stdDeviation="15" flood-color="#0b1b3f" flood-opacity=".2"/></filter>
+  </defs>
+  <rect width="480" height="360" fill="url(#bg)"/>
+  <circle cx="404" cy="62" r="102" fill="#fff" opacity=".45"/>
+  <circle cx="68" cy="312" r="76" fill="#bfd3f4" opacity=".3"/>
+  <ellipse cx="240" cy="316" rx="88" ry="13" fill="#0b1b3f" opacity=".11"/>
+  <g filter="url(#sh)">
+    <path d="M202 70h76l14 24v186c0 24-20 44-44 44h-16c-24 0-44-20-44-44V94l14-24Z" fill="url(#body)"/>
+    <path d="M202 70h76l14 24v186c0 24-20 44-44 44h-16c-24 0-44-20-44-44V94l14-24Z" fill="none" stroke="#1e40af" stroke-width="2" opacity=".5"/>
+    <rect x="208" y="52" width="64" height="34" rx="12" fill="url(#cap)"/>
+    <path d="M218 50c0-10 8-18 22-18s22 8 22 18" fill="none" stroke="#2f6be0" stroke-width="7" stroke-linecap="round"/>
+    <rect x="214" y="62" width="52" height="5" rx="2.5" fill="#7aa7f2" opacity=".6"/>
+    <rect x="196" y="160" width="88" height="70" rx="12" fill="#f8fafc"/>
+    <path d="M216 178h48M216 190h36M216 202h42" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"/>
+    <path d="M240 210l8 4-8 4" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>
+    <path d="M214 94v154" stroke="#93c5fd" stroke-width="5" stroke-linecap="round" opacity=".4"/>
+    <path d="M270 112v120" stroke="#0a1834" stroke-width="4" stroke-linecap="round" opacity=".18"/>
+  </g>
+</svg>

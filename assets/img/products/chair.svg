@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="Ergonomic office chair">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4f8ff"/><stop offset="1" stop-color="#dbe7fb"/></linearGradient>
+    <linearGradient id="back" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1b3a70"/><stop offset="1" stop-color="#0a1834"/></linearGradient>
+    <linearGradient id="seat" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#3b82f6"/><stop offset="1" stop-color="#1d4ed8"/></linearGradient>
+    <filter id="sh" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="16" stdDeviation="15" flood-color="#0b1b3f" flood-opacity=".2"/></filter>
+  </defs>
+  <rect width="480" height="360" fill="url(#bg)"/>
+  <circle cx="404" cy="62" r="102" fill="#fff" opacity=".45"/>
+  <circle cx="68" cy="312" r="76" fill="#bfd3f4" opacity=".3"/>
+  <ellipse cx="240" cy="322" rx="124" ry="13" fill="#0b1b3f" opacity=".1"/>
+  <g filter="url(#sh)">
+    <g transform="rotate(-3 240 150)">
+      <rect x="158" y="62" width="164" height="132" rx="38" fill="url(#back)"/>
+      <rect x="174" y="80" width="132" height="52" rx="20" fill="#2f6be0" opacity=".32"/>
+      <path d="M184 150h112" stroke="#7aa7f2" stroke-width="4" stroke-linecap="round" opacity=".4"/>
+      <path d="M184 162h112" stroke="#7aa7f2" stroke-width="4" stroke-linecap="round" opacity=".25"/>
+      <rect x="170" y="178" width="140" height="16" rx="8" fill="#173463"/>
+    </g>
+    <path d="M152 196h176c10 0 18 8 18 18v18c0 10-8 18-18 18H152c-10 0-18-8-18-18v-18c0-10 8-18 18-18Z" fill="url(#seat)"/>
+    <path d="M152 206h176" stroke="#93c5fd" stroke-width="4" stroke-linecap="round" opacity=".5"/>
+    <path d="M136 196v-18c0-8 6-14 14-14h12" fill="none" stroke="#173463" stroke-width="11" stroke-linecap="round"/>
+    <path d="M344 196v-18c0-8-6-14-14-14h-12" fill="none" stroke="#173463" stroke-width="11" stroke-linecap="round"/>
+    <rect x="228" y="250" width="24" height="34" rx="8" fill="#94a3b8"/>
+    <rect x="222" y="250" width="36" height="9" rx="4.5" fill="#cbd5e1"/>
+    <path d="M240 282l-74 30M240 282l74 30M240 282l-48 34M240 282l48 34" stroke="#64748b" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="166" cy="314" r="8" fill="#334155"/>
+    <circle cx="314" cy="314" r="8" fill="#334155"/>
+    <circle cx="192" cy="318" r="7" fill="#334155"/>
+    <circle cx="288" cy="318" r="7" fill="#334155"/>
+    <circle cx="240" cy="283" r="9" fill="#cbd5e1"/>
+  </g>
+</svg>
